@@ -1,0 +1,6 @@
+{
+  "name": "压缩图片",
+  "operation_id": "image_compress",
+  "icon_name": "image_compress.png",
+  "description": "按目标体积批量压缩图片并输出 JPG 副本。"
+}
